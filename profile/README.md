@@ -5,6 +5,8 @@ We build SPY 0DTE options trading bots in Python, with AI coding assistants, and
 **Free and open source**
 
 - [0dte-bot-safety-kit](https://github.com/0dtebot/0dte-bot-safety-kit): half-day aware exit time, exit guard, double-read position reconcile, capped limit prices. MIT, with tests.
+- [awesome-0dte](https://github.com/0dtebot/awesome-0dte): curated list of 0DTE research, broker APIs, options data, backtesting libraries, market calendars and safety tools.
+- [Research archive](https://0dtebot.com/guides#research): gamma flip, charm and vanna, put/call ratio, CPI and FOMC days and more, with every verdict.
 
 **Free research and tools**
 
