@@ -1,0 +1,16 @@
+## 0DTE Bot
+
+We build SPY 0DTE options trading bots in Python, with AI coding assistants, and we test trading ideas the honest way: rules written down before the test, entries at the ask and exits at the bid, and controls that catch the usual illusions.
+
+**Free and open source**
+
+- [0dte-bot-safety-kit](https://github.com/0dtebot/0dte-bot-safety-kit): half-day aware exit time, exit guard, double-read position reconcile, capped limit prices. MIT, with tests.
+
+**Free research and tools**
+
+- [We tested 10 popular 0DTE strategies on real bid/ask data](https://0dtebot.com/tested-0dte-strategies): 13 of 14 versions failed.
+- [0DTE exit time calculator](https://0dtebot.com/0dte-exit-time-calculator): half days, holidays and broker cutoffs.
+- [How to build a trading bot with Claude Code or ChatGPT](https://0dtebot.com/build-trading-bot-with-claude-code) without blowing up your account.
+- [Free lesson: how 0DTE options really behave](https://0dtebot.com/lesson-1).
+
+**Course and code** at [0dtebot.com](https://0dtebot.com). Educational content and software, not investment advice.
