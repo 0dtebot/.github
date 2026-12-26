@@ -1,6 +1,8 @@
 ## 0DTE Bot
 
-We build SPY 0DTE options trading bots in Python, with AI coding assistants, and we test trading ideas the honest way: rules written down before the test, entries at the ask and exits at the bid, and controls that catch the usual illusions.
+0DTE Bot ([0dtebot.com](https://0dtebot.com)) is downloadable trading-bot software for SPY 0DTE options from VBLT Services Inc. (Darien, IL, USA): you pay $199 once, run it on your own computer, and it includes no strategy or signals. A one-click installer sets it up and runs 434 self-tests, and dry run stays on until you switch it off. [Watch the real install](https://youtu.be/6ishpMxLA1Q).
+
+We also test trading ideas the honest way: rules written down before the test, entries at the ask and exits at the bid, and controls that catch the usual illusions.
 
 **Free and open source**
 
@@ -15,4 +17,4 @@ We build SPY 0DTE options trading bots in Python, with AI coding assistants, and
 - [How to build a trading bot with Claude Code or ChatGPT](https://0dtebot.com/build-trading-bot-with-claude-code) without blowing up your account.
 - [Free lesson: how 0DTE options really behave](https://0dtebot.com/lesson-1).
 
-**Course and code** at [0dtebot.com](https://0dtebot.com). Educational content and software, not investment advice.
+Not affiliated with 0dte.com, 0-dte.com or 0dte.bot. Educational content and software, not investment advice.
